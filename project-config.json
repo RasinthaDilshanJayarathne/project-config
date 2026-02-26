@@ -1,0 +1,26 @@
+{
+    "TestApp": {
+      "repo": "https://github.com/RasinthaDilshanJayarathne/TestApp.git",
+      "branch": "main",
+      "services": ["All"],
+      "targetServer": "Common",
+      "jdk": "JDK8",
+      "maven": "Maven3"
+    },
+    "fdacreditcardservices_sl": {
+      "repo": "https://codehub.combank.net/digital-banking/fdacreditcardservices_sl.git",
+      "branch": "master",
+      "services": ["All", "UserService", "PaymentService", "LibraryService"],
+      "targetServer": "Euronet",
+      "jdk": "JDK11",
+      "maven": "Maven3.6"
+    },
+    "LibraryApp": {
+      "repo": "https://github.com/RasinthaDilshanJayarathne/LibraryApp.git",
+      "branch": "master",
+      "services": ["All", "LibraryService"],
+      "targetServer": "Euronet",
+      "jdk": "JDK17",
+      "maven": "Maven3.8"
+    }
+  }
